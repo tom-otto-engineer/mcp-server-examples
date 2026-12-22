@@ -1,0 +1,32 @@
+{
+  "name": "mcp-slugify",
+  "version": "1.0.0",
+  "description": "MCP server that turns titles into URL slugs",
+  "type": "module",
+  "bin": {
+    "mcp-slugify": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "mcpName": "io.github.your-name/mcp-slugify",
+  "keywords": [
+    "mcp",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "mcp-server-examples",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Small, tested MCP server examples in TypeScript and Python: remote HTTP, OAuth, Cloudflare Workers, structured output, errors, resources and prompts, npm publishing and MCP Bundles.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
+    "@modelcontextprotocol/node": "^2.1.2",
+    "@modelcontextprotocol/server": "^2.4.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@anthropic-ai/mcpb": "^2.1.2",
+    "@types/node": "^24.13.3",
+    "typescript": "~6.0.2",
+    "vitest": "^3.2.7",
+    "wrangler": "4.147.0"
+  }
+}
